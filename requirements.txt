@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+
+
+tqdm~=4.67.1
+scikit-learn~=1.6.1
+matplotlib~=3.6.3
+pillow~=9.3.0
+setuptools~=78.1.1
+numpy~=1.24.4
+seaborn~=0.13.2
+pandas~=1.5.3

@@ -1,0 +1,33 @@
+/* RESET BROWSER PROBLEMS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;      /* prevents horizontal shifting */
+  font-family: "Inter", sans-serif;
+  background: #f5f9ff;
+}
+
+/* WRAPS ALL PAGES BELOW NAVBAR */
+.page-wrapper {
+  padding-top: 90px;       /* navbar height + breathing space */
+  width: 100%;
+  max-width: 100%;
+}
+
+/* GLOBAL LINK FIX */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* FIX FOR ROOT DIV SHRINK BUG */
+#root {
+  width: 100% !important;
+  max-width: 100% !important;
+}

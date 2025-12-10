@@ -1,0 +1,48 @@
+2025-12-06 01:09:39,230 - Training started
+2025-12-06 01:13:24,271 - Training started
+2025-12-06 01:14:01,364 - Training started
+2025-12-06 01:16:21,389 - Training started
+2025-12-06 01:18:18,633 - Training started
+2025-12-06 01:18:42,947 - Epoch: 1, Training loss: 0.7728824615478516, Training accuracy: 0.4782608695652174, Validating loss: 0.6928558349609375, Validating accuracy: 0.5714285714285714, Precision: 0.0, Recall: 0.0, f1 score: 0.0, auc: 0.6666666666666666
+2025-12-06 01:19:08,882 - Epoch: 2, Training loss: 0.7460189461708069, Training accuracy: 0.4782608695652174, Validating loss: 0.6929453015327454, Validating accuracy: 0.5714285714285714, Precision: 0.0, Recall: 0.0, f1 score: 0.0, auc: 0.6666666666666666
+2025-12-06 01:19:33,374 - Epoch: 3, Training loss: 0.6957473158836365, Training accuracy: 0.4782608695652174, Validating loss: 0.693067193031311, Validating accuracy: 0.5714285714285714, Precision: 0.0, Recall: 0.0, f1 score: 0.0, auc: 0.5833333333333334
+2025-12-06 01:19:57,564 - Epoch: 4, Training loss: 0.6722067594528198, Training accuracy: 0.4782608695652174, Validating loss: 0.6932420134544373, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.5833333333333334
+2025-12-06 01:20:20,897 - Epoch: 5, Training loss: 0.5890347361564636, Training accuracy: 0.7391304347826086, Validating loss: 0.6934853792190552, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.5833333333333334
+2025-12-06 01:20:42,516 - Epoch: 6, Training loss: 0.6227718591690063, Training accuracy: 0.6521739130434783, Validating loss: 0.6937932968139648, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.5833333333333334
+2025-12-06 01:21:05,203 - Epoch: 7, Training loss: 0.6070873737335205, Training accuracy: 0.6521739130434783, Validating loss: 0.6941198706626892, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.5833333333333334
+2025-12-06 01:21:30,793 - Epoch: 8, Training loss: 0.6098198294639587, Training accuracy: 0.6521739130434783, Validating loss: 0.6944518089294434, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.5833333333333334
+2025-12-06 01:21:55,372 - Epoch: 9, Training loss: 0.7367941737174988, Training accuracy: 0.6086956521739131, Validating loss: 0.6947494745254517, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.5833333333333334
+2025-12-06 01:22:19,691 - Epoch: 10, Training loss: 0.6207980513572693, Training accuracy: 0.6956521739130435, Validating loss: 0.6949613690376282, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.5833333333333334
+2025-12-06 01:22:44,103 - Epoch: 11, Training loss: 0.6406474113464355, Training accuracy: 0.6521739130434783, Validating loss: 0.695070743560791, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.5833333333333334
+2025-12-06 01:23:08,453 - Epoch: 12, Training loss: 0.5918357372283936, Training accuracy: 0.6086956521739131, Validating loss: 0.6950713396072388, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.6666666666666666
+2025-12-06 01:23:31,570 - Epoch: 13, Training loss: 0.5897642374038696, Training accuracy: 0.6521739130434783, Validating loss: 0.6949738264083862, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.6666666666666666
+2025-12-06 01:23:56,702 - Epoch: 14, Training loss: 0.5828655958175659, Training accuracy: 0.782608695652174, Validating loss: 0.6948172450065613, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.6666666666666666
+2025-12-06 01:24:22,482 - Epoch: 15, Training loss: 0.5896157026290894, Training accuracy: 0.6521739130434783, Validating loss: 0.6946393847465515, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.6666666666666666
+2025-12-06 01:24:47,654 - Epoch: 16, Training loss: 0.5229864120483398, Training accuracy: 0.7391304347826086, Validating loss: 0.6944504380226135, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.6666666666666666
+2025-12-06 01:25:12,717 - Epoch: 17, Training loss: 0.5189329981803894, Training accuracy: 0.7391304347826086, Validating loss: 0.6942634582519531, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.6666666666666666
+2025-12-06 01:25:37,888 - Epoch: 18, Training loss: 0.6330429911613464, Training accuracy: 0.6521739130434783, Validating loss: 0.6940763592720032, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.6666666666666666
+2025-12-06 01:26:03,141 - Epoch: 19, Training loss: 0.46017754077911377, Training accuracy: 0.8695652173913043, Validating loss: 0.693817138671875, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.6666666666666666
+2025-12-06 01:26:28,778 - Epoch: 20, Training loss: 0.6167945265769958, Training accuracy: 0.6956521739130435, Validating loss: 0.6934857964515686, Validating accuracy: 0.42857142857142855, Precision: 0.42857142857142855, Recall: 1.0, f1 score: 0.6, auc: 0.6666666666666666
+2025-12-06 03:27:54,605 - Training started
+2025-12-06 04:19:05,752 - Training started
+2025-12-06 04:50:36,064 - Epoch: 1, Train Loss: 0.666, Train Acc: 0.600, Test Loss: 0.591, Test Acc: 0.679, Val Loss: 0.568, Val Acc: 0.709, Precision: 0.737, Recall: 0.656, F1: 0.694, AUC: 0.775
+2025-12-06 05:22:01,379 - Epoch: 2, Train Loss: 0.599, Train Acc: 0.690, Test Loss: 0.535, Test Acc: 0.730, Val Loss: 0.530, Val Acc: 0.734, Precision: 0.775, Recall: 0.664, F1: 0.715, AUC: 0.804
+2025-12-06 05:53:27,097 - Epoch: 3, Train Loss: 0.560, Train Acc: 0.735, Test Loss: 0.501, Test Acc: 0.748, Val Loss: 0.499, Val Acc: 0.736, Precision: 0.831, Recall: 0.598, F1: 0.696, AUC: 0.843
+2025-12-06 06:24:51,072 - Epoch: 4, Train Loss: 0.533, Train Acc: 0.760, Test Loss: 0.464, Test Acc: 0.772, Val Loss: 0.460, Val Acc: 0.779, Precision: 0.755, Recall: 0.831, F1: 0.791, AUC: 0.865
+2025-12-06 06:56:15,325 - Epoch: 5, Train Loss: 0.500, Train Acc: 0.791, Test Loss: 0.428, Test Acc: 0.796, Val Loss: 0.436, Val Acc: 0.795, Precision: 0.765, Recall: 0.856, F1: 0.808, AUC: 0.883
+2025-12-06 07:27:39,082 - Epoch: 6, Train Loss: 0.468, Train Acc: 0.819, Test Loss: 0.429, Test Acc: 0.805, Val Loss: 0.429, Val Acc: 0.788, Precision: 0.882, Recall: 0.669, F1: 0.761, AUC: 0.898
+2025-12-06 07:59:02,113 - Epoch: 7, Train Loss: 0.438, Train Acc: 0.845, Test Loss: 0.358, Test Acc: 0.838, Val Loss: 0.374, Val Acc: 0.827, Precision: 0.774, Recall: 0.927, F1: 0.844, AUC: 0.927
+2025-12-06 08:30:25,107 - Epoch: 8, Train Loss: 0.408, Train Acc: 0.871, Test Loss: 0.336, Test Acc: 0.861, Val Loss: 0.349, Val Acc: 0.859, Precision: 0.831, Recall: 0.904, F1: 0.866, AUC: 0.942
+2025-12-06 09:01:51,511 - Epoch: 9, Train Loss: 0.378, Train Acc: 0.887, Test Loss: 0.317, Test Acc: 0.866, Val Loss: 0.324, Val Acc: 0.864, Precision: 0.833, Recall: 0.915, F1: 0.872, AUC: 0.941
+2025-12-06 09:33:15,916 - Epoch: 10, Train Loss: 0.359, Train Acc: 0.901, Test Loss: 0.281, Test Acc: 0.890, Val Loss: 0.294, Val Acc: 0.880, Precision: 0.908, Recall: 0.847, F1: 0.877, AUC: 0.951
+2025-12-06 10:04:40,100 - Epoch: 11, Train Loss: 0.348, Train Acc: 0.906, Test Loss: 0.293, Test Acc: 0.881, Val Loss: 0.296, Val Acc: 0.879, Precision: 0.843, Recall: 0.935, F1: 0.886, AUC: 0.957
+2025-12-06 10:36:21,366 - Epoch: 12, Train Loss: 0.330, Train Acc: 0.922, Test Loss: 0.294, Test Acc: 0.877, Val Loss: 0.299, Val Acc: 0.881, Precision: 0.832, Recall: 0.956, F1: 0.890, AUC: 0.961
+2025-12-06 11:07:56,531 - Epoch: 13, Train Loss: 0.321, Train Acc: 0.930, Test Loss: 0.258, Test Acc: 0.898, Val Loss: 0.279, Val Acc: 0.901, Precision: 0.960, Recall: 0.838, F1: 0.895, AUC: 0.963
+2025-12-06 11:40:09,839 - Epoch: 14, Train Loss: 0.306, Train Acc: 0.939, Test Loss: 0.301, Test Acc: 0.873, Val Loss: 0.349, Val Acc: 0.856, Precision: 0.967, Recall: 0.740, F1: 0.838, AUC: 0.954
+2025-12-06 12:12:18,052 - Epoch: 15, Train Loss: 0.304, Train Acc: 0.940, Test Loss: 0.237, Test Acc: 0.910, Val Loss: 0.250, Val Acc: 0.907, Precision: 0.924, Recall: 0.887, F1: 0.905, AUC: 0.964
+2025-12-06 12:43:54,718 - Epoch: 16, Train Loss: 0.294, Train Acc: 0.946, Test Loss: 0.218, Test Acc: 0.919, Val Loss: 0.234, Val Acc: 0.917, Precision: 0.942, Recall: 0.889, F1: 0.915, AUC: 0.966
+2025-12-06 13:17:19,674 - Epoch: 17, Train Loss: 0.285, Train Acc: 0.952, Test Loss: 0.216, Test Acc: 0.922, Val Loss: 0.241, Val Acc: 0.910, Precision: 0.920, Recall: 0.900, F1: 0.910, AUC: 0.966
+2025-12-06 14:20:11,454 - Epoch: 18, Train Loss: 0.275, Train Acc: 0.957, Test Loss: 0.245, Test Acc: 0.903, Val Loss: 0.235, Val Acc: 0.904, Precision: 0.886, Recall: 0.929, F1: 0.907, AUC: 0.968
+2025-12-06 15:13:16,874 - Epoch: 19, Train Loss: 0.273, Train Acc: 0.958, Test Loss: 0.222, Test Acc: 0.918, Val Loss: 0.235, Val Acc: 0.903, Precision: 0.929, Recall: 0.875, F1: 0.901, AUC: 0.966
+2025-12-06 16:17:48,391 - Epoch: 20, Train Loss: 0.273, Train Acc: 0.959, Test Loss: 0.220, Test Acc: 0.920, Val Loss: 0.224, Val Acc: 0.916, Precision: 0.958, Recall: 0.871, F1: 0.912, AUC: 0.974
+2025-12-06 16:33:25,834 - Training started
